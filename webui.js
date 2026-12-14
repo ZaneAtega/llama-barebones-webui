@@ -123,4 +123,4 @@ http.createServer((req, res) => {
     res.end(segments.length === 2 ? `${Html.style}<a href="${req.url}/chat">${system}</a>` : Html.build_html(system));
 }).listen(6969, "0.0.0.0");
 
-// New-NetFirewallRule -DisplayName "llama.cpp" -Protocol TCP -LocalPort 6970 -Action Allow -Profile Private
+// New-NetFirewallRule -DisplayName "llama.cpp" -Protocol TCP -LocalPort 6969,6970 -Action Allow -Profile Private

@@ -89,3 +89,5 @@ http.createServer((req, res) => {
         res.end();
     });
 }).listen(6971, "127.0.0.1");
+
+// (all(http.request.headers["origin"][*] ne "https://janitorai.com") and http.request.uri.path ne "/v1/chat/completions" and not http.request.method in {"POST" "OPTIONS"}
